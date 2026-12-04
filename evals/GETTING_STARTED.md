@@ -95,7 +95,7 @@ python3 evals/harness.py prepare-live localstack-hosted-api \
 
 Run the candidate task in a fresh session and grade it as in the local example, using `"$benchmark_live_run"`. Choose `localstack-hosted-ui` for browser exploration. For an intentional missing-source trial, omit the three source flags and record that condition separately.
 
-The harness snapshots each checkout's committed HEAD and records revisions. Local edits and Git history are excluded; repository HEAD is not proof of the deployed build. Record any source/deployment uncertainty. The [upstream profile guide](https://github.com/slawekradzyminski/awesome-localstack/blob/main/docs/PROFILE_URLS.md) describes the deployment URLs.
+The harness snapshots each checkout's committed HEAD and records revisions. Local edits and Git history are excluded; repository HEAD is not proof of the deployed build. Record any source/deployment uncertainty. The [upstream profile guide](https://github.com/slawekradzyminski/awesome-localstack/blob/main/docs-site/docs/reference/PROFILE_URLS.md) describes the deployment URLs.
 
 All supplied live profiles are **public read-only**, including the shared sandbox and local profile. Their task permits bounded public GET/browser observations; it excludes login/form submission, account creation, emails and data changes. OpenAPI may supply context, but documentation auditing is out of scope. For authenticated or mutating exploration, define a separately authorized isolated task. `stop` does not stop, reset or change any public deployment.
 
